@@ -1,24 +1,24 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-20T04:52:47.914Z",
+  "generatedAt": "2026-12-20T14:28:05.269Z",
   "files": {
     "blocklist-custom.json": {
-      "version": "2026-12-20.04:52",
+      "version": "2026-12-20.14:28",
       "sha256": "2a6c68dd6f91cfe99496251b8e79772ba9e49a47d4385606d3178e34f30d97f8",
       "bytes": 127
     },
     "blocklist.json": {
-      "version": "2026-12-20.04:52",
-      "sha256": "3bbc52560194068b5abc669bc7e429338272dfa5a842d5ba3686bf482056a564",
-      "bytes": 9056366
+      "version": "2026-12-20.14:28",
+      "sha256": "dc94c61f71d09d00587411cfdfa50dee8e69d84f72ed39756f2f56f25a7195e0",
+      "bytes": 9065720
     },
     "brands.json": {
-      "version": "2026-12-20.04:52",
+      "version": "2026-12-20.14:28",
       "sha256": "135ec260636f068aa74d0dedb55f64f2e809378cfe9ac118ef3dfcb4d1c3b42e",
       "bytes": 480
     },
     "tlds.json": {
-      "version": "2026-12-20.04:52",
+      "version": "2026-12-20.14:28",
       "sha256": "75cce0a186a86d8c599257a3a3d0cfc2af34b35b1f76e91af6681c77e42eb36d",
       "bytes": 143
     }
